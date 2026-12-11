@@ -10,11 +10,12 @@ import json
 import re
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 
 SOURCE = "https://berkeleyca.gov/your-government/city-council/city-council-agendas"
 MEETING_HREF = re.compile(r"/city-council-agendas/city-council-(\d{4}-\d{2}-\d{2})(?:-\d+)?/?$")
+REFRESH_AFTER = timedelta(hours=20)
 WHEN = re.compile(r"(\d{2})/(\d{2})/(\d{4})\s*-\s*(\d{1,2}:\d{2}\s*[ap]m)", re.I)
 
 
@@ -117,16 +118,18 @@ def main():
     if not meetings:
         sys.exit("No meetings found on the city page; meetings.json left unchanged.")
 
+    now = datetime.now(timezone.utc)
     data = {
         "source": SOURCE,
-        "checked": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "checked": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "meetings": meetings,
     }
-    # Only rewrite the file when the meetings themselves changed, so the
-    # Action doesn't make a commit every run just for a new timestamp.
+    # Rewrite when the meetings changed, or once the last check is older than
+    # REFRESH_AFTER so the site's "checked" time stays current.
     try:
         old = json.load(open(out_path, encoding="utf-8"))
-        if old.get("meetings") == meetings:
+        last = datetime.strptime(old.get("checked", ""), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        if old.get("meetings") == meetings and now - last < REFRESH_AFTER:
             print(f"No change ({len(meetings)} meetings).")
             return
     except (OSError, ValueError):
