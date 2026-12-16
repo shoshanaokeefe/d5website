@@ -73,6 +73,9 @@ a.top-name { padding: 0; border: 0; color: inherit; text-decoration: none; }
 .figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; margin: 30px 0 0; }
 figure { margin: 0; }
 figure img { display: block; width: 100%; height: auto; border: 1px solid rgba(0, 0, 0, .25); }
+.fig-one { max-width: 624px; margin: 30px 0 0; }
+.fig-q { max-width: 624px; margin: 6px 0 22px; }
+.figs figure img { aspect-ratio: 16 / 9; object-fit: cover; }
 figcaption { margin-top: 8px; color: var(--grey); font-size: 15px; font-style: italic; }
 
 .contact-note { max-width: 44em; margin: 0; padding: 22px 26px; background: var(--orange); border-left: 8px solid var(--black); font-size: 17px; }
@@ -142,6 +145,11 @@ footer a { color: var(--white); }
           <dt>Next</dt><dd>City Council vote on the final design and construction contract in spring 2027</dd>
         </dl>
       </div>
+
+      <figure class="fig-one" id="concept">
+        <img src="cedar-grant-concept.jpg" width="624" height="480" alt="Aerial view of Cedar Street at Grant Street with the proposed median drawn in the middle of Cedar on both sides of the intersection. The drawing marks crosswalks on both sides of the median, new red curb near each corner where parking would be removed, and the existing concrete diverters on Grant south of Cedar, which remain.">
+        <figcaption>Public Works&rsquo; preliminary concept (November&nbsp;20, 2026) for a 10-foot-wide median at Cedar and Grant.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -164,6 +172,34 @@ footer a { color: var(--white); }
       <div class="sh"><h2 id="similar">Similar crossings in Berkeley</h2></div>
       <div class="prose">
         <p>Berkeley has built median crossings like this at other intersections where Bicycle Boulevards cross a busier street. The crossing at Cedar and Ninth Street is on the same street and connects the Ninth Street Bicycle Boulevard across Cedar. Like the Grant project, it was built as part of a street repaving project, in 2020. The crossing at Dwight Way and California Street was built on a busy arterial with AC&nbsp;Transit service, where California Street serves as a bike route for students traveling to and from Longfellow Middle School.</p>
+      </div>
+      <div class="figs">
+        <figure>
+          <img src="cedar-ninth-median.jpg" width="624" height="343" loading="lazy" alt="Cedar Street at Ninth Street, with a concrete median in the middle of Cedar and striped crosswalks on either side of it.">
+          <figcaption>Median crossing on Cedar Street at Ninth Street, built in 2020 as part of a street repaving project.</figcaption>
+        </figure>
+        <figure>
+          <img src="dwight-california-median.jpg" width="624" height="351" loading="lazy" alt="Dwight Way at California Street, with a median island, green bike lane markings, crosswalks and a bicycle and pedestrian crossing sign.">
+          <figcaption>Median crossing on Dwight Way at California Street.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="today">
+    <div class="inner">
+      <div class="sh"><h2 id="today">The intersection today</h2></div>
+      <figure class="fig-one">
+        <img src="cedar-grant-aerial.jpg" width="624" height="417" loading="lazy" alt="Aerial view of Cedar Street at Grant Street as it is today, with no median.">
+        <figcaption>Cedar and Grant from above.</figcaption>
+      </figure>
+      <div class="figs">
+        <figure>
+          <img src="cedar-grant-corner.jpg" width="624" height="349" loading="lazy" alt="A person walking across a crosswalk at Cedar and Grant, in front of a corner building with a painted blue mural.">
+        </figure>
+        <figure>
+          <img src="cedar-grant-street.jpg" width="624" height="333" loading="lazy" alt="Grant Street at Cedar, with Do Not Enter signs, bike lane markings and a planted traffic diverter.">
+        </figure>
       </div>
     </div>
   </section>
@@ -192,9 +228,13 @@ footer a { color: var(--white); }
         <h3 id="traffic">Will traffic increase on Edith and Josephine?</h3>
         <p>The median blocks left turns and northbound through traffic along Grant across Cedar. Public Works estimates the diverted traffic at about 3% of the intersection&rsquo;s daily traffic. That works out to roughly 23 additional cars in the morning peak hour and 9 additional cars in the afternoon peak hour on each of Edith and Josephine, or about one additional car every three minutes at the busiest time.</p>
         <p>After construction, the City will collect traffic data on both streets and add traffic calming if they meet the City&rsquo;s criteria.</p>
+        <figure class="fig-q">
+          <img src="cedar-grant-traffic.jpg" width="624" height="383" loading="lazy" alt="Map of the blocks around Cedar and Grant. Red arrows at Grant show the turns the median would block; green arrows at Edith and at Josephine show where that traffic is expected to turn instead.">
+          <figcaption>Expected traffic changes. Red arrows show blocked movements; green arrows show where diverted traffic is expected to go.</figcaption>
+        </figure>
 
         <h3 id="parking">How much parking will be lost?</h3>
-        <p>Public Works estimates six on-street parking spaces in total. The final median width (10 to 12&nbsp;feet) has not yet been decided. Public Works recommends a minimum width of 10&nbsp;feet so the median can hold cargo bikes and bikes with trailers, which are more common near schools.</p>
+        <p>Public Works estimates six on-street parking spaces in total. The final median width (10 to 12&nbsp;feet) has not yet been decided. Public Works recommends a minimum width of 10&nbsp;feet so the median can hold cargo bikes and bikes with trailers, which are more common near schools. The <a href="#concept">concept drawing</a> shows where parking would be removed.</p>
 
         <h3 id="notice">How was the community notified?</h3>
         <p>The project was presented to the Transportation and Infrastructure Commission on October&nbsp;15, 2026. A mailer went out the week of November&nbsp;2 to addresses near the intersection and on nearby blocks of Edith, Josephine, Vine, Virginia and Lincoln. An online public meeting was held November&nbsp;16, and the comment period ran through December&nbsp;7.</p>
