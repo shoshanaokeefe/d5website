@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar and Grant Median Crossing | Berkeley District 5</title>
+<meta name="description" content="The proposed median crossing on Cedar Street at Grant Street: what it includes, what Public Works told us about traffic and parking, and what happens next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --blue: #0082BA;
+  --blue-text: #006A99;
+  --orange: #ECA02E;
+  --black: #000;
+  --white: #fff;
+  --grey: rgba(0, 0, 0, .68);
+  --sans: "Montserrat", Arial, sans-serif;
+  --serif: "Lora", Georgia, serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 16px; }
+body { margin: 0; background: var(--white); color: var(--black); font: 18px/1.6 var(--serif); overflow-x: clip; }
+a { color: var(--blue-text); text-underline-offset: .18em; }
+a:hover { color: var(--black); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.inner { max-width: 1200px; margin: 0 auto; padding: 0 max(4vw, 20px); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--black); color: #fff; padding: 10px 16px; font: 700 14px var(--sans); z-index: 9; }
+.skip:focus { left: 8px; }
+
+.sh { border-bottom: 8px solid var(--black); padding-bottom: 6px; margin: 0 0 28px; }
+.sh h2 { margin: 0; font: 700 clamp(26px, 3.2vw, 42px)/1 var(--sans); text-transform: uppercase; letter-spacing: -.5px; }
+
+.top { background: var(--orange); }
+.top .inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 24px; min-height: 56px; }
+.top-name { font: 800 15px var(--sans); letter-spacing: 1px; text-transform: uppercase; }
+a.top-name { padding: 0; border: 0; color: inherit; text-decoration: none; }
+.top ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 0; padding: 0; list-style: none; }
+.top a { display: inline-block; padding: 14px 0 11px; border-bottom: 3px solid transparent; color: var(--black); font: 700 13px var(--sans); letter-spacing: 1px; text-transform: uppercase; text-decoration: none; }
+.top a:hover { border-bottom-color: var(--black); }
+
+.hero { position: relative; color: var(--white); text-align: center; border-bottom: 8px solid var(--black); background: var(--blue-text); }
+.hero .inner { padding-top: 64px; padding-bottom: 56px; }
+.hero h1 { margin: 0 auto 18px; max-width: 18ch; font: 800 clamp(40px, 6.2vw, 80px)/.98 var(--sans); text-transform: uppercase; letter-spacing: -2px; text-wrap: balance; }
+.hero-sub { margin: 0 auto; max-width: 32em; font: italic 400 clamp(19px, 2vw, 24px)/1.45 var(--serif); }
+
+.section { padding: 56px 0; }
+.section + .section { padding-top: 8px; }
+.prose { max-width: 44em; }
+.prose p { margin: 0 0 18px; }
+.updated { color: var(--grey); font-size: 15px; font-style: italic; }
+
+.glance { margin: 34px 0 0; padding: 26px 30px 28px; background: #FFF6E6; border: 4px solid var(--orange); }
+.glance h2 { margin: 0 0 16px; font: 800 15px var(--sans); letter-spacing: 1px; text-transform: uppercase; }
+.glance dl { margin: 0; display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 12px 22px; }
+.glance dt { font: 700 13px/1.9 var(--sans); letter-spacing: 1px; text-transform: uppercase; }
+.glance dd { margin: 0; font-size: 17px; }
+
+.includes { max-width: 44em; margin: 0 0 22px; padding-left: 22px; }
+.includes li { margin-bottom: 8px; }
+
+.qa { max-width: 44em; }
+.qa h3 { margin: 38px 0 10px; padding-top: 14px; border-top: 3px solid var(--black); font: 700 22px/1.25 var(--sans); text-transform: uppercase; letter-spacing: .3px; }
+.qa h3:first-child { margin-top: 0; }
+.qa p { margin: 0 0 16px; }
+.toc { margin: 0 0 40px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 2px solid var(--blue-text); color: var(--blue-text); font: 700 12px var(--sans); letter-spacing: 1px; text-transform: uppercase; text-decoration: none; }
+.toc a:hover { background: var(--blue-text); color: var(--white); }
+
+.figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; margin: 30px 0 0; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid rgba(0, 0, 0, .25); }
+figcaption { margin-top: 8px; color: var(--grey); font-size: 15px; font-style: italic; }
+
+.contact-note { max-width: 44em; margin: 0; padding: 22px 26px; background: var(--orange); border-left: 8px solid var(--black); font-size: 17px; }
+.contact-note a { color: var(--black); font-weight: 600; }
+
+footer { background: var(--black); color: var(--white); font-size: 15px; }
+footer .inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; padding-top: 30px; padding-bottom: 34px; }
+footer p { margin: 0; max-width: 46em; }
+footer a { color: var(--white); }
+
+@media (max-width: 760px) {
+  .figs { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .top .inner { padding-top: 6px; padding-bottom: 6px; }
+  .top ul { gap: 0 16px; }
+  .hero h1 { letter-spacing: -1px; }
+  .glance { padding: 20px 18px 22px; }
+  .glance dl { grid-template-columns: 1fr; gap: 2px; }
+  .glance dd { margin-bottom: 10px; }
+}
+@media print { .top ul, .toc { display: none; } .hero { background: #fff; color: #000; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top">
+  <div class="inner">
+    <a class="top-name" href="index.html">Berkeley District 5</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="index.html#newsletters">Newsletters</a></li>
+        <li><a href="index.html#meetings">Council meetings</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="https://lp.constantcontactpages.com/sl/dJBS6si">Subscribe</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="inner">
+      <h1 id="page-title">Cedar and Grant Median Crossing</h1>
+      <p class="hero-sub">What we learned from Public Works about the proposed crossing on Cedar Street at Grant Street.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="About this page">
+    <div class="inner">
+      <div class="prose">
+        <p>Our office has heard from many community members about the proposed median crossing at Cedar and Grant. Some wrote in support of a safer crossing on Cedar. Others raised concerns about the project&rsquo;s impact on nearby streets, parking, school traffic and the neighborhood. We read every message.</p>
+        <p>On December&nbsp;9, my office, along with incoming Councilmember Wrubel&rsquo;s office, met with the Director of Public Works, the Deputy Director of Public Works, and the Measure&nbsp;FF manager to share these concerns and get answers to residents&rsquo; questions. This page brings together what we learned, along with information from the City&rsquo;s project materials. We will continue to update this page as the project moves forward.</p>
+        <p class="updated">Last updated December&nbsp;15, 2026</p>
+      </div>
+
+      <div class="glance">
+        <h2>At a glance</h2>
+        <dl>
+          <dt>What</dt><dd>A concrete median refuge island on Cedar Street at Grant Street, with high-visibility crosswalks and new accessible curb ramps</dd>
+          <dt>Funding</dt><dd>$100,000 from Measure&nbsp;FF</dd>
+          <dt>Status</dt><dd>Public comments closed December&nbsp;7. Public Works is reviewing comments and developing the final design.</dd>
+          <dt>Next</dt><dd>City Council vote on the final design and construction contract in spring 2027</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="includes">
+    <div class="inner">
+      <div class="sh"><h2 id="includes">What the project includes</h2></div>
+      <ul class="includes">
+        <li>A concrete median refuge island on Cedar Street at Grant Street</li>
+        <li>High-visibility markings on the two existing crosswalks</li>
+        <li>Two new marked crosswalks, including one on the west side of the intersection</li>
+        <li>New accessible curb ramps at all four corners</li>
+        <li>Underground conduit so lighting could be added in the future</li>
+      </ul>
+      <p class="prose">This work will be built together with the planned repaving of Cedar Street between Sacramento Street and Martin Luther King Jr.&nbsp;Way.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="similar">
+    <div class="inner">
+      <div class="sh"><h2 id="similar">Similar crossings in Berkeley</h2></div>
+      <div class="prose">
+        <p>Berkeley has built median crossings like this at other intersections where Bicycle Boulevards cross a busier street. The crossing at Cedar and Ninth Street is on the same street and connects the Ninth Street Bicycle Boulevard across Cedar. Like the Grant project, it was built as part of a street repaving project, in 2020. The crossing at Dwight Way and California Street was built on a busy arterial with AC&nbsp;Transit service, where California Street serves as a bike route for students traveling to and from Longfellow Middle School.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="questions">
+    <div class="inner">
+      <div class="sh"><h2 id="questions">Questions and answers</h2></div>
+      <ul class="toc">
+        <li><a href="#why-here">Why this intersection?</a></li>
+        <li><a href="#why-median">Why a median?</a></li>
+        <li><a href="#stop-sign">Why not a stop sign?</a></li>
+        <li><a href="#traffic">Edith and Josephine</a></li>
+        <li><a href="#parking">Parking</a></li>
+        <li><a href="#notice">Notification</a></li>
+      </ul>
+      <div class="qa">
+        <h3 id="why-here">Why this intersection?</h3>
+        <p>Cedar Street is one of Berkeley&rsquo;s Vision Zero High-Injury Streets: the small share of City streets where a disproportionate number of people are killed or seriously injured. The 2026 Bicycle Plan, approved by the City Council in June 2026, identifies Grant Street as a future Bicycle Boulevard. The plan calls for safer crossings where Bicycle Boulevards meet busier streets like Cedar, which carries about 8,000 vehicles a day. According to the City, there have been five reported collisions at Cedar and Grant since 2016, including one serious-injury collision involving a bicyclist.</p>
+
+        <h3 id="why-median">Why a median?</h3>
+        <p>A median shortens the crossing. People walking and biking can cross one direction of traffic at a time and wait safely in the middle, and they are more visible to drivers. A median also tends to slow drivers by narrowing the lane. Unlike a stop sign or signal, it does not require drivers to stop when no one is crossing.</p>
+
+        <h3 id="stop-sign">Why not a four-way stop sign?</h3>
+        <p>Based on traffic counts taken in fall 2026, Cedar carries about 8,000 vehicles a day. Per Public Works, the intersection does not meet state requirements for an all-way stop. State guidelines say stop signs should not be used to control speed, and stop signs placed where they are not warranted tend to reduce compliance overall.</p>
+
+        <h3 id="traffic">Will traffic increase on Edith and Josephine?</h3>
+        <p>The median blocks left turns and northbound through traffic along Grant across Cedar. Public Works estimates the diverted traffic at about 3% of the intersection&rsquo;s daily traffic. That works out to roughly 23 additional cars in the morning peak hour and 9 additional cars in the afternoon peak hour on each of Edith and Josephine, or about one additional car every three minutes at the busiest time.</p>
+        <p>After construction, the City will collect traffic data on both streets and add traffic calming if they meet the City&rsquo;s criteria.</p>
+
+        <h3 id="parking">How much parking will be lost?</h3>
+        <p>Public Works estimates six on-street parking spaces in total. The final median width (10 to 12&nbsp;feet) has not yet been decided. Public Works recommends a minimum width of 10&nbsp;feet so the median can hold cargo bikes and bikes with trailers, which are more common near schools.</p>
+
+        <h3 id="notice">How was the community notified?</h3>
+        <p>The project was presented to the Transportation and Infrastructure Commission on October&nbsp;15, 2026. A mailer went out the week of November&nbsp;2 to addresses near the intersection and on nearby blocks of Edith, Josephine, Vine, Virginia and Lincoln. An online public meeting was held November&nbsp;16, and the comment period ran through December&nbsp;7.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Contact">
+    <div class="inner">
+      <p class="contact-note">Questions about this project? Email the District&nbsp;5 office at <a href="mailto:sokeefe@berkeleyca.gov">sokeefe@berkeleyca.gov</a> or call <a href="tel:+15109817150">(510) 981-7150</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">
+    <p>Office of Councilmember Shoshana O'Keefe, Berkeley City Council District 5.</p>
+    <p><a href="index.html">Back to the District 5 home page</a></p>
+  </div>
+</footer>
+</body>
+</html>
