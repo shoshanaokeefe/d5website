@@ -1,7 +1,15 @@
 {
   "source": "https://berkeleyca.gov/your-government/city-council/city-council-agendas",
-  "checked": "2026-12-30T22:01:51Z",
+  "checked": "2027-01-01T01:22:21Z",
   "meetings": [
+    {
+      "date": "2027-01-05",
+      "time": "3:30 pm",
+      "type": "Closed Session",
+      "page": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2027-01-05",
+      "agenda": "https://berkeleyca.gov/city-council-special-closed-meeting-eagenda-january-5-2027",
+      "agendaPdf": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2027-01-05%20Special%20Closed%20Agenda%20-%20Council.pdf"
+    },
     {
       "date": "2026-12-15",
       "time": "6:00 pm",
